@@ -18,6 +18,8 @@
       --cue-border: #cedef7;
     }
     * { box-sizing: border-box; }
+    /* Prevent double-tap zoom while keeping scrolling and pinch zoom. */
+    html, .slide, .toolbar, .bottom { touch-action: manipulation; }
     body {
       margin: 0;
       background: var(--background);
